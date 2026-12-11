@@ -59,6 +59,7 @@ declare module 'vue' {
     DeleteAAS: typeof import('./components/AppNavigation/DeleteAAS.vue')['default']
     DeleteConfirmDialog: typeof import('./components/Plugins/Submodels/FileSystem/components/dialogs/DeleteConfirmDialog.vue')['default']
     DeleteDialog: typeof import('./components/EditorComponents/DeleteDialog.vue')['default']
+    DerivedFromElement: typeof import('./components/UIComponents/DerivedFromElement.vue')['default']
     DescriptionElement: typeof import('./components/UIComponents/DescriptionElement.vue')['default']
     DescriptionTooltip: typeof import('./components/UIComponents/DescriptionTooltip.vue')['default']
     DisplayField: typeof import('./components/Widgets/DisplayField.vue')['default']

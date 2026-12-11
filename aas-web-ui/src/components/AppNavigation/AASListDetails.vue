@@ -97,6 +97,13 @@
               getKeyTypeAbbreviation(assetAdministrationShellData.modelType)
             "
           />
+          <!-- AAS DerivedFrom -->
+          <v-divider v-if="assetAdministrationShellData?.derivedFrom?.keys?.length > 0" />
+
+          <DerivedFromElement
+            v-if="assetAdministrationShellData?.derivedFrom?.keys?.length > 0"
+            :derived-from-object="assetAdministrationShellData.derivedFrom"
+          />
           <!-- AAS Administrative Information-->
           <v-divider v-if="assetAdministrationShellData?.administration" />
 
